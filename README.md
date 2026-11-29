@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0035-search-insert-position) |
 | [0128-longest-consecutive-sequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0135-candy) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0283-move-zeroes](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0414-third-maximum-number) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0135-candy) |
 | [0605-can-place-flowers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0605-can-place-flowers) |
 ## Union-Find
 |  |
