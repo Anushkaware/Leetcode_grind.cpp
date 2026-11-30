@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0135-candy) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0283-move-zeroes](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0283-move-zeroes) |
+| [0376-wiggle-subsequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0376-wiggle-subsequence) |
 | [0414-third-maximum-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0485-max-consecutive-ones) |
@@ -117,9 +118,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0135-candy](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0135-candy) |
+| [0376-wiggle-subsequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0376-wiggle-subsequence) |
 | [0605-can-place-flowers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0605-can-place-flowers) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0128-longest-consecutive-sequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0376-wiggle-subsequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0376-wiggle-subsequence) |
 <!---LeetCode Topics End-->
