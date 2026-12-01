@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1480-running-sum-of-1d-array) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1672-richest-customer-wealth) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Two Pointers
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
