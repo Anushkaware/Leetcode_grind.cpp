@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0007-reverse-integer) |
+| [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
