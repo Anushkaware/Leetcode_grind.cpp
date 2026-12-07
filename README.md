@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
@@ -70,12 +72,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [1768-merge-strings-alternately](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1768-merge-strings-alternately) |
 ## Math
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
