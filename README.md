@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -149,4 +150,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0376-wiggle-subsequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0376-wiggle-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
