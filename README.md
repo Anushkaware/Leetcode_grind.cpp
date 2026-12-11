@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0326-power-of-three) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -175,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1025-divisor-game) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
