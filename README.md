@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
+| [0342-power-of-four](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -180,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
