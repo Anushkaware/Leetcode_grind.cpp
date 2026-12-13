@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [0941-valid-mountain-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0977-squares-of-a-sorted-array) |
+| [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
+| [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1582-special-positions-in-a-binary-matrix) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
+| [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/2022-convert-1d-array-into-2d-array) |
 ## String
