@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
+| [0661-image-smoother](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0661-image-smoother) |
 | [0704-binary-search](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
+| [0661-image-smoother](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0661-image-smoother) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
