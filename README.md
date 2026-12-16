@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
+| [1266-minimum-time-visiting-all-points](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1480-running-sum-of-1d-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1025-divisor-game) |
+| [1266-minimum-time-visiting-all-points](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -190,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0342-power-of-four) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
