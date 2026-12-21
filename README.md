@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0128-longest-consecutive-sequence) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0463-island-perimeter](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0263-ugly-number](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0263-ugly-number) |
