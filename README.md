@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0135-candy) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0074-search-a-2d-matrix) |
 | [0463-island-perimeter](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0128-longest-consecutive-sequence) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Greedy
