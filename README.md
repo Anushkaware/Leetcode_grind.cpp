@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
+| [0885-spiral-matrix-iii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0885-spiral-matrix-iii) |
 | [0941-valid-mountain-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0661-image-smoother) |
 | [0766-toeplitz-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
+| [0885-spiral-matrix-iii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0885-spiral-matrix-iii) |
 | [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0289-game-of-life) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
+| [0885-spiral-matrix-iii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0885-spiral-matrix-iii) |
 | [0999-available-captures-for-rook](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0999-available-captures-for-rook) |
 | [1260-shift-2d-grid](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/2022-convert-1d-array-into-2d-array) |
