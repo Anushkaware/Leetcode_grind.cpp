@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0463-island-perimeter](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0485-max-consecutive-ones) |
+| [0498-diagonal-traverse](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0498-diagonal-traverse) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0628-maximum-product-of-three-numbers) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0289-game-of-life) |
 | [0419-battleships-in-a-board](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0419-battleships-in-a-board) |
 | [0463-island-perimeter](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0463-island-perimeter) |
+| [0498-diagonal-traverse](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0498-diagonal-traverse) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0661-image-smoother) |
 | [0766-toeplitz-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0766-toeplitz-matrix) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0289-game-of-life) |
+| [0498-diagonal-traverse](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0498-diagonal-traverse) |
 | [0566-reshape-the-matrix](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0832-flipping-an-image) |
 | [0885-spiral-matrix-iii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0885-spiral-matrix-iii) |
