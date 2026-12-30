@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0242-valid-anagram) |
+| [0520-detect-capital](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1768-merge-strings-alternately](https://github.com/Anushkaware/Leetcode_grind.cpp/tree/master/1768-merge-strings-alternately) |
 ## Math
